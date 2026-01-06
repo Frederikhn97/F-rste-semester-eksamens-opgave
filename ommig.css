@@ -1,0 +1,544 @@
+:root {
+  --orange: #f2b24d;
+  --text: #1a1a1a;
+  --muted: #5b5b5b;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+}
+.ommig-wrapper {
+  padding: 0 40px 40px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr;
+  gap: 3rem;
+}
+.om-mig-title {
+  font-size: 45px;
+  letter-spacing: 6px;
+  color: black;
+  font-family: "Syncopate", sans-serif;
+  font-weight: 500;
+  padding: 40px;
+  margin: 0;
+}
+.hero {
+  padding: 40px;
+}
+.topnav {
+  width: 100%;
+  background: #f2b24d;
+  padding: 12px 40px;
+}
+
+.topnav__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-btn {
+  background: #fff;
+  color: #000;
+  padding: 6px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 200;
+}
+.nav-btnhideplusshow {
+  display: none;
+  background: #fff;
+  color: #000;
+  padding: 6px 50px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 200;
+}
+
+.nav-btnforside {
+  background: #fff;
+  color: #000;
+  padding: 6px 50px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 200;
+}
+.profiltekst {
+  margin: 0 0 22px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 560px;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 2px;
+  font-size: 16px;
+}
+.semesterudbytte-liste {
+  margin: 0 0 22px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 560px;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+.semesterudbytte {
+  margin: 0 0 22px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 560px;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 2px;
+  font-size: 16px;
+}
+.semesterudbytte2 {
+  margin: 0 0 22px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 560px;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 2px;
+  font-size: 16px;
+}
+.kompetencer__title {
+  cursor: pointer;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  display: inline-block;
+  padding-bottom: 0.25rem;
+  font-family: "Syncopate", sans-serif;
+  font-weight: 400;
+  color: #f2b24d;
+}
+.minestyrker__title {
+  cursor: pointer;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  display: inline-block;
+  padding-bottom: 0.25rem;
+  font-family: "Syncopate", sans-serif;
+  font-weight: 400;
+  white-space: nowrap;
+  position: static;
+  transform: none;
+  margin: 0px;
+  color: #f2b24d;
+}
+
+.kompetencer__liste {
+  margin-top: 1.2rem;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 2rem;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+.minestyrker__liste {
+  margin-top: 1.2rem;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 2rem;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 4px;
+  font-size: 14px;
+}
+.hidden {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.kompetencer__liste:not(.hidden) {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.kompetencer__liste li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f3b24b;
+}
+
+.minestyrker__liste {
+  margin-top: 1.2rem;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: rem;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.hidden {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.minestyrker__liste:not(.hidden) {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.minestyrker__liste li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.styrker-section {
+  position: relative;
+}
+.dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f3b24b;
+  flex: 0 0 22px;
+}
+
+.ommig-billede {
+  width: min(520px, 100%);
+  height: auto;
+  display: block;
+}
+.accordion-section h2 {
+  margin: 0;
+}
+.accordion-section {
+  position: relative;
+  height: fit-content;
+  min-height: 100%;
+  gap: 32px;
+}
+section.KOMPETENCER:has(.kompetencer__liste:not(.hidden)) + .styrker-section {
+  margin-top: 3rem;
+}
+/* @media (max-width: 900px) {
+  .ommig-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.profiltekst {
+  order: 1;
+}
+.ommig-billede {
+  order: 2;
+}
+semesterudbytte {
+  order: 3;
+}
+.semesterudbytte-liste {
+  order: 3;
+}
+.semesterudbytte2 {
+  order: 4;
+}
+.accordion-section {
+  order: 5;
+} */
+/* @media (max-width: 768px) {
+  .ommig-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ommig-section {
+    order: 1;
+  }
+  .ommig-billede {
+    order: 2;
+  }
+  .accordion-section {
+    order: 3;
+  } 
+  .profiltekst {
+    margin: 0 0 22px;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 560px;
+    font-family: "Instrument Sans", sans-serif;
+    letter-spacing: 2px;
+    font-size: 12px;
+  }
+} */
+@media (max-width: 1050px) {
+  .profiltekst {
+    margin: 0 0 22px;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 560px;
+    font-family: "Instrument Sans", sans-serif;
+    letter-spacing: 2px;
+    font-size: 12px;
+  }
+  .ommig-billede {
+    width: min(520px, 100%);
+    height: auto;
+    display: block;
+    padding-bottom: 40px;
+  }
+
+  .kompetencer__title {
+    cursor: pointer;
+    letter-spacing: 0.2625em;
+    text-transform: uppercase;
+    display: inline-block;
+    padding-bottom: 0.1875rem;
+    font-family: "Syncopate", sans-serif;
+    font-weight: 400;
+    color: #f2b24d;
+  }
+
+  .minestyrker__title {
+    cursor: pointer;
+    letter-spacing: 0.2625em;
+    text-transform: uppercase;
+    display: inline-block;
+    padding-bottom: 0.1875rem;
+    font-family: "Syncopate", sans-serif;
+    font-weight: 400;
+    white-space: nowrap;
+    position: static;
+    transform: none;
+    margin: 0px;
+    color: #f2b24d;
+  }
+
+  .kompetencer__liste {
+    margin-top: 0.9rem;
+    padding-left: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.5rem;
+    transition: max-height 0.225s ease, opacity 0.225s ease;
+    font-family: "Instrument Sans", sans-serif;
+    letter-spacing: 1.5px;
+    font-size: 16px;
+  }
+
+  .minestyrker__liste {
+    margin-top: 0.9rem;
+    padding-left: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.5rem;
+    transition: max-height 0.225s ease, opacity 0.225s ease;
+    font-family: "Instrument Sans", sans-serif;
+    letter-spacing: 3px;
+    font-size: 16px;
+  }
+
+  .hidden {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+
+  .kompetencer__liste:not(.hidden),
+  .minestyrker__liste:not(.hidden) {
+    max-height: 375px;
+    opacity: 1;
+  }
+
+  .kompetencer__liste li,
+  .minestyrker__liste li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .styrker-section {
+    position: relative;
+  }
+
+  .dot {
+    width: 16.5px;
+    height: 16.5px;
+    border-radius: 50%;
+    background: #f3b24b;
+    flex: 0 0 16.5px;
+  }
+}
+@media (max-width: 900px) {
+  .ommig-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 40px;
+    text-align: center;
+  }
+
+  .ommig-billede,
+  .accordion-section {
+    grid-column: auto;
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: -40px;
+  }
+  .om-mig-title {
+    font-size: 45px;
+    letter-spacing: 6px;
+    color: black;
+    font-family: "Syncopate", sans-serif;
+    font-weight: 500;
+    margin: 0;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 40px 40px 0;
+    text-align: center;
+  }
+  .profiltekst {
+    margin: 0 0 22px;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 560px;
+    font-family: "Instrument Sans", sans-serif;
+    letter-spacing: 2px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ommig-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .ommig-section {
+    order: 1;
+  }
+  .ommig-billede {
+    order: 2;
+  }
+  .accordion-section {
+    order: 3;
+  }
+  .om-mig-title {
+    font-size: 45px;
+    letter-spacing: 6px;
+    color: black;
+    font-family: "Syncopate", sans-serif;
+    font-weight: 500;
+    margin: 0;
+    margin-bottom: 40px;
+    text-align: left;
+    margin-top: 40px;
+    padding: 40px 40px 0;
+  }
+  .profiltekst {
+    margin: 0 0 22px;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 560px;
+    font-family: "Instrument Sans", sans-serif;
+
+    letter-spacing: 2px;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (max-width: 500px) {
+  .om-mig-title {
+    font-size: 28px;
+    letter-spacing: 6px;
+    color: black;
+    font-family: "Syncopate", sans-serif;
+    font-weight: 500;
+    padding: 40px;
+    margin: 0;
+  }
+  .topnav {
+    padding: 12px 40px;
+  }
+}
+@media (max-width: 550px) {
+  .topnav {
+    width: 100%;
+    background: #f2b24d;
+    padding: 12px 40px;
+  }
+
+  .topnav__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .nav-links {
+    display: flex;
+    justify-content: center;
+    justify-content: right;
+    width: 100%;
+  }
+
+  .nav-btn {
+    background: #fff;
+    color: #000;
+    padding: 4px 11px;
+    border-radius: 599px;
+    text-decoration: none;
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 200;
+    font-size: 0.6em;
+  }
+
+  .nav-btnforside {
+    background: #fff;
+    color: #000;
+    padding: 4px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 200;
+    font-size: 0.6em;
+  }
+
+  .nav-btnforside {
+    display: none;
+  }
+  .nav-btnhideplusshow {
+    display: block;
+    background: #fff;
+    color: #000;
+    padding: 4px 11px;
+    border-radius: 599px;
+    text-decoration: none;
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 200;
+    font-size: 0.6em;
+  }
+}
